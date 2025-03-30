@@ -1,4 +1,4 @@
-# cppandas Documentation
+# cppandas
 
 ## Introduction
 cppandas is a lightweight C++ library for handling tabular data, inspired by Python's pandas. It provides basic functionalities for loading, manipulating, and displaying data from CSV files.
