@@ -4,10 +4,28 @@
 cppandas is a lightweight C++ library for handling tabular data, inspired by Python's pandas. It provides basic functionalities for loading, manipulating, and displaying data from CSV files.
 
 ## Installation
-To use CppPandas, include the `cppandas.h` and `cppandas.cpp` files in your project and compile them with your C++ program.
+### 1. Using Precompiled Library
+If you prefer linking against the precompiled static library (`libcppandas.a`), follow these steps:
+
+1. Copy `cppandas.h` to your project's include directory.
+2. Copy `libcppandas.a` to your project's `lib` directory.
+3. Compile and link
+
+example `g++`
+```sh
+g++ main.cpp -o main -Iinclude -Llib -lcppandas
+```
+
+### 2. Using Source Files
+Include `cppandas.h` and `cppandas.cpp` in your project:
 
 ```cpp
 #include "cppandas.h"
+```
+
+Compile with:
+```sh
+g++ main.cpp cppandas.cpp -o main
 ```
 
 ## Usage
@@ -35,7 +53,8 @@ df.show_frame();
 ### Displaying Data
 
 ```cpp
-df.head(5); // Show first 5 rows
+df.head(); // default Show first 5 rows
+df.head(10); // Show first 10 rows 
 ```
 
 ### Accessing a Column
